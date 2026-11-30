@@ -42,3 +42,23 @@ print(matrix[-2:], matrix[-2:].shape)
 print(matrix[:, :2], matrix[:, :2].shape)
 print(matrix[1:4, 2:5], matrix[1:4, 2:5].shape)
 print(matrix[-2:, -2:], matrix[-2:, -2:].shape)
+
+
+
+changed_hours = hours.copy()
+#copy нужен чтобы не потерять исходные значения массива
+changed_hours[2:5] = 99
+changed_hours[1::2] = -1
+print(changed_hours)
+print(hours)
+changed_matrix = matrix.copy()
+changed_matrix[1, :] = 0
+changed_matrix[:, -1] = -1
+changed_matrix[1:4, 1:4] = 100
+print(changed_matrix)
+print(matrix)
+
+
+
+
+
