@@ -9,3 +9,12 @@ print(hours.shape)
 print(hours.ndim)
 print(hours.size)
 print(hours.dtype)
+
+
+print(hours[2])
+print(hours[-1])
+print(hours[2:6])
+print(hours[::2])
+print(hours[::-1])
+
+
